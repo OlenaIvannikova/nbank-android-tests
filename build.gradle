@@ -1,0 +1,35 @@
+plugins {
+    id 'java'
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+
+group 'nbank-android-tests'
+version '1.0-SNAPSHOT'
+
+repositories{
+    mavenCentral()
+}
+
+def junitVersion = "5.8.2",
+    restAssuredVersion = "5.4.0",
+    allureVersion = "2.19.0",
+    appiumVersion = "10.0.0"
+
+dependencies{
+    testImplementation "org.junit.jupiter:junit-jupiter-api:$junitVersion"
+    testRuntimeOnly "org.junit.jupiter:junit-jupiter-engine:$junitVersion"
+
+    testImplementation "io.appium:java-client:$appiumVersion"
+
+    testImplementation "io.rest-assured:rest-assured:$restAssuredVersion"
+    testImplementation "io.qameta.allure:allure-junit5:$allureVersion"
+
+}
+
+test {
+    useJUnitPlatform()
+}
