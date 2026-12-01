@@ -1,0 +1,173 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<hierarchy rotation="0">
+    <node bounds="[0,0][1080,2340]" checkable="false" checked="false" class="android.widget.FrameLayout"
+        clickable="false" content-desc="" drawing-order="0" enabled="true" focusable="false"
+        focused="false" hint="" index="0" long-clickable="false" package="com.nobugsbank"
+        password="false" resource-id="" scrollable="false" selected="false" text="">
+        <node bounds="[0,0][1080,2340]" checkable="false" checked="false" class="android.widget.LinearLayout"
+            clickable="false" content-desc="" drawing-order="1" enabled="true"
+            focusable="false" focused="false" hint="" index="0" long-clickable="false"
+            package="com.nobugsbank" password="false" resource-id="" scrollable="false"
+            selected="false" text="">
+            <node bounds="[0,0][1080,2340]" checkable="false" checked="false" class="android.widget.FrameLayout"
+                clickable="false" content-desc="" drawing-order="2" enabled="true"
+                focusable="false" focused="false" hint="" index="0"
+                long-clickable="false" package="com.nobugsbank" password="false" resource-id=""
+                scrollable="false" selected="false" text="">
+                <node bounds="[0,0][1080,2340]" checkable="false" checked="false"
+                    class="android.widget.LinearLayout" clickable="false" content-desc=""
+                    drawing-order="1" enabled="true" focusable="false" focused="false"
+                    hint="" index="0" long-clickable="false" package="com.nobugsbank"
+                    password="false" resource-id="com.nobugsbank:id/action_bar_root" scrollable="false" selected="false"
+                    text="">
+                    <node bounds="[0,0][1080,2340]" checkable="false" checked="false"
+                        class="android.widget.FrameLayout" clickable="false" content-desc=""
+                        drawing-order="2" enabled="true" focusable="false" focused="false"
+                        hint="" index="0" long-clickable="false" package="com.nobugsbank"
+                        password="false" resource-id="android:id/content" scrollable="false"
+                        selected="false" text="">
+                        <node bounds="[0,0][1080,2340]" checkable="false" checked="false" class="android.widget.FrameLayout"
+                            clickable="false" content-desc="" drawing-order="1"
+                            enabled="true" focusable="false" focused="false" hint=""
+                            index="0" long-clickable="false" package="com.nobugsbank"
+                            password="false" resource-id="" scrollable="false"
+                            selected="false" text="">
+                            <node bounds="[0,0][1080,2340]" checkable="false" checked="false" class="android.view.ViewGroup"
+                                clickable="false" content-desc="" drawing-order="1"
+                                enabled="true" focusable="false" focused="false" hint=""
+                                index="0" long-clickable="false" package="com.nobugsbank"
+                                password="false" resource-id="" scrollable="false"
+                                selected="false" text="">
+                                <node bounds="[0,0][1080,2340]" checkable="false" checked="false"
+                                    class="android.view.ViewGroup" clickable="false"
+                                    content-desc="" drawing-order="1" enabled="true"
+                                    focusable="false" focused="false" hint=""
+                                    index="0" long-clickable="false" package="com.nobugsbank"
+                                    password="false" resource-id="" scrollable="false"
+                                    selected="false" text="">
+                                    <node bounds="[0,0][1080,2340]" checkable="false" checked="false"
+                                        class="android.view.ViewGroup" clickable="false"
+                                        content-desc="" drawing-order="1" enabled="true"
+                                        focusable="false" focused="false" hint=""
+                                        index="0" long-clickable="false" package="com.nobugsbank"
+                                        password="false" resource-id="" scrollable="false"
+                                        selected="false" text="" />
+                                    <node bounds="[0,0][1080,2340]" checkable="false" checked="false"
+                                        class="android.view.ViewGroup" clickable="false"
+                                        content-desc="" drawing-order="2" enabled="true"
+                                        focusable="false" focused="false" hint=""
+                                        index="1" long-clickable="false" package="com.nobugsbank"
+                                        password="false" resource-id="" scrollable="false"
+                                        selected="false" text="">
+                                        <node bounds="[0,0][1080,2340]" checkable="false" checked="false"
+                                            class="android.widget.ScrollView"
+                                            clickable="false" content-desc=""
+                                            drawing-order="1" enabled="true" focusable="false"
+                                            focused="false" hint="" index="0"
+                                            long-clickable="false" package="com.nobugsbank"
+                                            password="false" resource-id=""
+                                            scrollable="false" selected="false" text="">
+                                            <node bounds="[0,0][1080,2340]" checkable="false" checked="false"
+                                                class="android.view.ViewGroup"
+                                                clickable="false" content-desc=""
+                                                drawing-order="1" enabled="true" focusable="false"
+                                                focused="false" hint="" index="1"
+                                                long-clickable="false" package="com.nobugsbank"
+                                                password="false" resource-id=""
+                                                scrollable="false" selected="false" text="">
+                                                <node bounds="[0,0][1080,2340]" checkable="false" checked="false"
+                                                    class="android.view.ViewGroup"
+                                                    clickable="false" content-desc=""
+                                                    drawing-order="1" enabled="true"
+                                                    focusable="false" focused="false"
+                                                    hint="" index="1"
+                                                    long-clickable="false" package="com.nobugsbank"
+                                                    password="false" resource-id=""
+                                                    scrollable="false" selected="false"
+                                                    text="">
+                                                    <node bounds="[0,0][1080,2340]" checkable="false" checked="false"
+                                                        class="android.view.ViewGroup"
+                                                        clickable="false" content-desc=""
+                                                        drawing-order="1" enabled="true"
+                                                        focusable="false" focused="false"
+                                                        hint="" index="0"
+                                                        long-clickable="false" package="com.nobugsbank"
+                                                        password="false" resource-id=""
+                                                        scrollable="false" selected="false"
+                                                        text="" />
+                                                    <node bounds="[375,552][705,882]" checkable="false" checked="false"
+                                                        class="android.widget.ImageView"
+                                                        clickable="false" content-desc=""
+                                                        drawing-order="2" enabled="true"
+                                                        focusable="false" focused="false"
+                                                        hint="" index="1"
+                                                        long-clickable="false" package="com.nobugsbank"
+                                                        password="false" resource-id=""
+                                                        scrollable="false"
+                                                        selected="false" text="" />
+                                                    <node bounds="[65,1006][1015,1107]" checkable="false" checked="false"
+                                                        class="android.widget.TextView"
+                                                        clickable="false" content-desc=""
+                                                        drawing-order="3" enabled="true"
+                                                        focusable="false" focused="false"
+                                                        hint="" index="2"
+                                                        long-clickable="false" package="com.nobugsbank"
+                                                        password="false" resource-id=""
+                                                        scrollable="false"
+                                                        selected="false" text="Login" />
+                                                    <node bounds="[65,1165][1015,1315]" checkable="false" checked="false"
+                                                        class="android.widget.EditText"
+                                                        clickable="true" content-desc=""
+                                                        drawing-order="4" enabled="true"
+                                                        focusable="true" focused="false"
+                                                        hint="Username" index="3"
+                                                        long-clickable="true" package="com.nobugsbank"
+                                                        password="false" resource-id=""
+                                                        scrollable="false"
+                                                        selected="false" text="Username" />
+                                                    <node bounds="[65,1373][1015,1523]" checkable="false" checked="false"
+                                                        class="android.widget.EditText"
+                                                        clickable="true" content-desc=""
+                                                        drawing-order="5" enabled="true"
+                                                        focusable="true" focused="false"
+                                                        hint="Password" index="4"
+                                                        long-clickable="true" package="com.nobugsbank"
+                                                        password="true" resource-id=""
+                                                        scrollable="false"
+                                                        selected="false" text="Password" />
+                                                    <node bounds="[65,1639][1015,1789]" checkable="false" checked="false"
+                                                        class="android.view.ViewGroup"
+                                                        clickable="true"
+                                                        content-desc="Login" drawing-order="6"
+                                                        enabled="true" focusable="true"
+                                                        focused="false" hint=""
+                                                        index="5" long-clickable="false"
+                                                        package="com.nobugsbank" password="false"
+                                                        resource-id=""
+                                                        scrollable="false"
+                                                        selected="false" text="">
+                                                        <node bounds="[467,1681][613,1747]" checkable="false" checked="false"
+                                                            class="android.widget.TextView"
+                                                            clickable="false" content-desc=""
+                                                            drawing-order="1" enabled="true"
+                                                            focusable="false" focused="false"
+                                                            hint="" index="0"
+                                                            long-clickable="false"
+                                                            package="com.nobugsbank" password="false"
+                                                            resource-id=""
+                                                            scrollable="false"
+                                                            selected="false" text="Login" />
+                                                    </node>
+                                                </node>
+                                            </node>
+                                        </node>
+                                    </node>
+                                </node>
+                            </node>
+                        </node>
+                    </node>
+                </node>
+            </node>
+        </node>
+    </node>
+</hierarchy>
